@@ -37,6 +37,7 @@ class OrderController extends Controller
      * @bodyParam items.*.quantity int required Example: 24
      * @bodyParam items.*.unit_price numeric Price per unit before discount. Omit to use the customer's price list. Example: 17.69
      * @bodyParam items.*.discount_percent numeric 0-100. Example: 0
+     * @bodyParam allow_negative_stock boolean Skip the stock availability check for every line. Defaults to false. Example: false
      *
      * @response 201 {"message": "Order created successfully.", "data": {"id": 63, "customer_id": 211, "status": "pending", "total_amount": "1256.76"}}
      * @response 422 {"message": "Order items are required."}
@@ -52,6 +53,7 @@ class OrderController extends Controller
             'items.*.quantity' => ['required', 'integer', 'min:1'],
             'items.*.unit_price' => ['nullable', 'numeric', 'min:0'],
             'items.*.discount_percent' => ['nullable', 'numeric', 'min:0', 'max:100'],
+            'allow_negative_stock' => ['nullable', 'boolean'],
         ]);
 
         if ($validator->fails()) {
@@ -61,10 +63,12 @@ class OrderController extends Controller
             ], 422);
         }
 
+        $allowNegativeStock = (bool) ($request->boolean('allow_negative_stock'));
+
         try {
-            $order = DB::transaction(function () use ($validator) {
+            $order = DB::transaction(function () use ($validator, $allowNegativeStock) {
                 $order = $this->orderService->createOrder($validator->validated());
-                $this->stockService->reduceStockFromOrder($order);
+                $this->stockService->reduceStockFromOrder($order, ! $allowNegativeStock);
 
                 return $order;
             });

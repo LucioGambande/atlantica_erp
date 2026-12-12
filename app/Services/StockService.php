@@ -59,9 +59,9 @@ class StockService
         ];
     }
 
-    public function reduceStockFromOrder(Order $order): void
+    public function reduceStockFromOrder(Order $order, bool $enforceStockAvailability = true): void
     {
-        DB::transaction(function () use ($order): void {
+        DB::transaction(function () use ($order, $enforceStockAvailability): void {
             $order->loadMissing('orderItems.product');
 
             if ($order->orderItems->isEmpty()) {
@@ -87,6 +87,7 @@ class StockService
                     (int) $orderItem->quantity,
                     self::REFERENCE_ORDER,
                     $order->id,
+                    enforceStockAvailability: $enforceStockAvailability,
                     lotId: $orderItem->lot_id,
                     warehouseId: $order->warehouse_id,
                 );
