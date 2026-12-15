@@ -27,6 +27,7 @@ use Filament\Tables;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Collection as RecordsCollection;
 use Illuminate\Support\Number;
 use RuntimeException;
 use Throwable;
@@ -449,6 +450,31 @@ class OrderResource extends Resource
             ])
             ->bulkActions([
                 Tables\Actions\BulkActionGroup::make([
+                    Tables\Actions\BulkAction::make('printConsolidated')
+                        ->label('Imprimir consolidado')
+                        ->icon('heroicon-o-printer')
+                        ->color('gray')
+                        ->modalHeading('Imprimir consolidado')
+                        ->modalSubmitActionLabel('Imprimir')
+                        ->deselectRecordsAfterCompletion()
+                        ->form([
+                            Forms\Components\Radio::make('with_prices')
+                                ->label('Precios')
+                                ->options([
+                                    '1' => 'Con precios',
+                                    '0' => 'Sin precios',
+                                ])
+                                ->default('1')
+                                ->required(),
+                        ])
+                        ->action(function (RecordsCollection $records, array $data, $livewire): void {
+                            $url = route('orders.print.consolidated', [
+                                'orders' => $records->pluck('id')->all(),
+                                'with_prices' => $data['with_prices'],
+                            ]);
+
+                            $livewire->redirect($url);
+                        }),
                     Tables\Actions\DeleteBulkAction::make(),
                 ]),
             ]);

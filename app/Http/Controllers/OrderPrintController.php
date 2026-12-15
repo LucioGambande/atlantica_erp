@@ -28,4 +28,36 @@ class OrderPrintController extends Controller
             ->setPaper('a4')
             ->stream($this->printService->pdfFilename($orderModel));
     }
+
+    public function consolidated(Request $request): Response
+    {
+        $orderIds = collect($request->query('orders', []))
+            ->map(fn ($id) => (int) $id)
+            ->filter()
+            ->unique()
+            ->values()
+            ->all();
+
+        if ($orderIds === []) {
+            abort(422, 'No se seleccionaron pedidos para el consolidado.');
+        }
+
+        $orders = $this->printService->findManyForPrint($orderIds);
+
+        if ($orders->isEmpty()) {
+            abort(404, 'No se encontraron pedidos imprimibles para el consolidado.');
+        }
+
+        $document = $this->printService->buildConsolidatedPrintData(
+            $orders,
+            $request->boolean('with_prices', true),
+        );
+
+        return Pdf::loadView('orders.consolidated-pdf', [
+            'document' => $document,
+            'logoBase64' => $this->printService->logoBase64(),
+        ])
+            ->setPaper('a4')
+            ->stream($this->printService->consolidatedPdfFilename());
+    }
 }

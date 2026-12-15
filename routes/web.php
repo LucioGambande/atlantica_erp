@@ -34,6 +34,8 @@ Route::middleware('auth')->group(function () {
     });
 
     Route::middleware('role_or_permission:manage orders')->group(function (): void {
+        Route::get('/admin/orders/print/consolidated', [OrderPrintController::class, 'consolidated'])
+            ->name('orders.print.consolidated');
         Route::get('/admin/orders/{order}/print', [OrderPrintController::class, 'show'])
             ->name('orders.print');
     });
