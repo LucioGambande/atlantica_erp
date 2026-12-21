@@ -276,7 +276,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -297,7 +297,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -598,7 +598,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"
@@ -878,7 +878,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -899,7 +899,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -1200,7 +1200,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"
@@ -1661,7 +1661,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -1682,7 +1682,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -1983,7 +1983,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"

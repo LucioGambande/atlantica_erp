@@ -20,6 +20,7 @@ class PurchaseInvoice extends Model
         'generates_stock_movement',
         'stock_movements_recorded',
         'total_amount',
+        'has_vat',
         'received_at',
     ];
 
@@ -29,6 +30,7 @@ class PurchaseInvoice extends Model
             'generates_stock_movement' => 'boolean',
             'stock_movements_recorded' => 'boolean',
             'total_amount' => 'decimal:2',
+            'has_vat' => 'boolean',
             'received_at' => 'datetime',
         ];
     }
@@ -60,7 +62,7 @@ class PurchaseInvoice extends Model
 
     public function vatRate(): float
     {
-        return VatTotals::rate();
+        return $this->has_vat ? VatTotals::rate() : 0.0;
     }
 
     public function netAmount(): float
@@ -73,7 +75,7 @@ class PurchaseInvoice extends Model
             return $fromItems;
         }
 
-        return VatTotals::netFromGross((float) $this->total_amount);
+        return VatTotals::netFromGross((float) $this->total_amount, $this->vatRate());
     }
 
     public function grossAmount(): float
@@ -83,7 +85,7 @@ class PurchaseInvoice extends Model
         $fromItems = round((float) $this->purchaseInvoiceItems->sum('total_price'), 2);
 
         if ($fromItems > 0) {
-            return VatTotals::grossFromNet($fromItems);
+            return VatTotals::grossFromNet($fromItems, $this->vatRate());
         }
 
         return round((float) $this->total_amount, 2);

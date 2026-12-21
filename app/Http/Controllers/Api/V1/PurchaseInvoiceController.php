@@ -51,6 +51,7 @@ class PurchaseInvoiceController extends Controller
             'document_number' => ['required', 'string', 'max:255', 'unique:purchase_invoices,document_number'],
             'status' => ['nullable', 'in:draft,received,paid'],
             'total_amount' => ['required', 'numeric', 'min:0'],
+            'has_vat' => ['nullable', 'boolean'],
             'received_at' => ['nullable', 'date'],
             'items' => ['required', 'array', 'min:1'],
             'items.*.product_id' => ['nullable', 'integer', 'exists:products,id'],
@@ -78,6 +79,7 @@ class PurchaseInvoiceController extends Controller
                     'document_number' => $data['document_number'],
                     'status' => $data['status'] ?? 'draft',
                     'total_amount' => $data['total_amount'],
+                    'has_vat' => $data['has_vat'] ?? true,
                     'received_at' => $data['received_at'] ?? null,
                 ]);
 
@@ -112,6 +114,7 @@ class PurchaseInvoiceController extends Controller
             'warehouse_id' => ['sometimes', 'nullable', 'integer', 'exists:warehouses,id'],
             'status' => ['sometimes', 'in:draft,received,paid'],
             'total_amount' => ['sometimes', 'numeric', 'min:0'],
+            'has_vat' => ['sometimes', 'boolean'],
             'received_at' => ['sometimes', 'nullable', 'date'],
         ]);
 

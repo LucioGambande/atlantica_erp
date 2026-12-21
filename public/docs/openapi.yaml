@@ -226,7 +226,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -244,7 +244,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -502,7 +502,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -700,7 +700,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -718,7 +718,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -976,7 +976,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -1196,7 +1196,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -1214,7 +1214,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -1472,7 +1472,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -1670,7 +1670,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -1688,7 +1688,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -1946,7 +1946,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -2167,7 +2167,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -2185,7 +2185,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -2443,7 +2443,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -2641,7 +2641,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -2659,7 +2659,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -2917,7 +2917,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -3137,7 +3137,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -3155,7 +3155,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -3413,7 +3413,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -3611,7 +3611,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -3629,7 +3629,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -3887,7 +3887,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -4117,7 +4117,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -4135,7 +4135,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -4393,7 +4393,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -4591,7 +4591,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -4609,7 +4609,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -4867,7 +4867,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -5147,7 +5147,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -5165,7 +5165,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -5423,7 +5423,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -5621,7 +5621,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -5639,7 +5639,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -5897,7 +5897,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -6118,7 +6118,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -6136,7 +6136,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -6394,7 +6394,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -6592,7 +6592,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -6610,7 +6610,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -6868,7 +6868,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -7266,7 +7266,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -7284,7 +7284,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -7542,7 +7542,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -7740,7 +7740,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -7758,7 +7758,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -8016,7 +8016,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -8135,6 +8135,11 @@ paths:
                       unit_price: 17.69
                   items:
                     type: string
+                allow_negative_stock:
+                  type: boolean
+                  description: 'Skip the stock availability check for every line. Defaults to false.'
+                  example: false
+                  nullable: true
               required:
                 - customer_id
                 - items
@@ -8323,7 +8328,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -8341,7 +8346,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -8599,7 +8604,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -8797,7 +8802,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -8815,7 +8820,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -9073,7 +9078,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -9109,6 +9114,1019 @@ paths:
                           example: '->'
       tags:
         - Orders
+    parameters:
+      -
+        in: path
+        name: order_id
+        description: 'The ID of the order.'
+        example: 16
+        required: true
+        schema:
+          type: integer
+  '/api/v1/orders/{order_id}/items':
+    patch:
+      summary: 'Add an item to an existing order'
+      operationId: addAnItemToAnExistingOrder
+      description: "Only allowed while the order has no invoice yet and isn't cancelled.\nReduces stock for the added line the same way order creation does.\nSet `allow_negative_stock` to bypass the stock check (e.g. a product\nthat hasn't received its first purchase invoice yet)."
+      parameters: []
+      responses:
+        500:
+          description: ''
+          content:
+            application/json:
+              schema:
+                type: object
+                example:
+                  message: 'SQLSTATE[08006] [7] could not translate host name "pgsql" to address: nodename nor servname provided, or not known (Connection: pgsql, Host: pgsql, Port: 5432, Database: erp_db, SQL: select * from "personal_access_tokens" where "token" = 52b6290039065c3b2187f7816389a576184bbf52ce590c376dbf6890beb9255e limit 1)'
+                  exception: Illuminate\Database\QueryException
+                  file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                  line: 838
+                  trace:
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                      line: 999
+                      function: runQueryCallback
+                      class: Illuminate\Database\Connection
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                      line: 978
+                      function: tryAgainIfCausedByLostConnection
+                      class: Illuminate\Database\Connection
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                      line: 796
+                      function: handleQueryException
+                      class: Illuminate\Database\Connection
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                      line: 411
+                      function: run
+                      class: Illuminate\Database\Connection
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php
+                      line: 3509
+                      function: select
+                      class: Illuminate\Database\Connection
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php
+                      line: 3494
+                      function: runSelect
+                      class: Illuminate\Database\Query\Builder
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php
+                      line: 4084
+                      function: '{closure:Illuminate\Database\Query\Builder::get():3493}'
+                      class: Illuminate\Database\Query\Builder
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php
+                      line: 3493
+                      function: onceWithColumns
+                      class: Illuminate\Database\Query\Builder
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+                      line: 902
+                      function: get
+                      class: Illuminate\Database\Query\Builder
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+                      line: 884
+                      function: getModels
+                      class: Illuminate\Database\Eloquent\Builder
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Concerns/BuildsQueries.php
+                      line: 366
+                      function: get
+                      class: Illuminate\Database\Eloquent\Builder
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/sanctum/src/PersonalAccessToken.php
+                      line: 61
+                      function: first
+                      class: Illuminate\Database\Eloquent\Builder
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/sanctum/src/Guard.php
+                      line: 43
+                      function: findToken
+                      class: Laravel\Sanctum\PersonalAccessToken
+                      type: '::'
+                    -
+                      function: __invoke
+                      class: Laravel\Sanctum\Guard
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Auth/RequestGuard.php
+                      line: 56
+                      function: call_user_func
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Auth/GuardHelpers.php
+                      line: 56
+                      function: user
+                      class: Illuminate\Auth\RequestGuard
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php
+                      line: 82
+                      function: check
+                      class: Illuminate\Auth\RequestGuard
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php
+                      line: 61
+                      function: authenticate
+                      class: Illuminate\Auth\Middleware\Authenticate
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Auth\Middleware\Authenticate
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 137
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Routing/Router.php
+                      line: 821
+                      function: then
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Routing/Router.php
+                      line: 800
+                      function: runRouteWithinStack
+                      class: Illuminate\Routing\Router
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Routing/Router.php
+                      line: 764
+                      function: runRoute
+                      class: Illuminate\Routing\Router
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Routing/Router.php
+                      line: 753
+                      function: dispatchToRoute
+                      class: Illuminate\Routing\Router
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php
+                      line: 200
+                      function: dispatch
+                      class: Illuminate\Routing\Router
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 180
+                      function: '{closure:Illuminate\Foundation\Http\Kernel::dispatchToRouter():197}'
+                      class: Illuminate\Foundation\Http\Kernel
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/livewire/livewire/src/Features/SupportDisablingBackButtonCache/DisableBackButtonCacheMiddleware.php
+                      line: 19
+                      function: '{closure:Illuminate\Pipeline\Pipeline::prepareDestination():178}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Livewire\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
+                      line: 38
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php
+                      line: 31
+                      function: handle
+                      class: Illuminate\Foundation\Http\Middleware\TransformsRequest
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
+                      line: 38
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php
+                      line: 51
+                      function: handle
+                      class: Illuminate\Foundation\Http\Middleware\TransformsRequest
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Foundation\Http\Middleware\TrimStrings
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php
+                      line: 27
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Http\Middleware\ValidatePostSize
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php
+                      line: 109
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php
+                      line: 74
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Http\Middleware\HandleCors
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php
+                      line: 58
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Http\Middleware\TrustProxies
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php
+                      line: 22
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php
+                      line: 26
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 219
+                      function: handle
+                      class: Illuminate\Http\Middleware\ValidatePathEncoding
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                      line: 137
+                      function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php
+                      line: 175
+                      function: then
+                      class: Illuminate\Pipeline\Pipeline
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php
+                      line: 144
+                      function: sendRequestThroughRouter
+                      class: Illuminate\Foundation\Http\Kernel
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Strategies/Responses/ResponseCalls.php
+                      line: 236
+                      function: handle
+                      class: Illuminate\Foundation\Http\Kernel
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Strategies/Responses/ResponseCalls.php
+                      line: 229
+                      function: callLaravelRoute
+                      class: Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Strategies/Responses/ResponseCalls.php
+                      line: 103
+                      function: makeApiCall
+                      class: Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Strategies/Responses/ResponseCalls.php
+                      line: 39
+                      function: makeResponseCall
+                      class: Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Extractor.php
+                      line: 471
+                      function: __invoke
+                      class: Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Extractor.php
+                      line: 397
+                      function: iterateThroughStrategies
+                      class: Knuckles\Scribe\Extracting\Extractor
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Extractor.php
+                      line: 94
+                      function: fetchResponses
+                      class: Knuckles\Scribe\Extracting\Extractor
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/GroupedEndpoints/GroupedEndpointsFromApp.php
+                      line: 186
+                      function: processRoute
+                      class: Knuckles\Scribe\Extracting\Extractor
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Console/View/Components/Task.php
+                      line: 41
+                      function: '{closure:Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp::extractEndpointsInfoFromLaravelApp():185}'
+                      class: Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Console/View/Components/Factory.php
+                      line: 59
+                      function: render
+                      class: Illuminate\Console\View\Components\Task
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/GroupedEndpoints/GroupedEndpointsFromApp.php
+                      line: 183
+                      function: __call
+                      class: Illuminate\Console\View\Components\Factory
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/GroupedEndpoints/GroupedEndpointsFromApp.php
+                      line: 73
+                      function: extractEndpointsInfoFromLaravelApp
+                      class: Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/GroupedEndpoints/GroupedEndpointsFromApp.php
+                      line: 51
+                      function: extractEndpointsInfoAndWriteToDisk
+                      class: Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Commands/GenerateDocumentation.php
+                      line: 55
+                      function: get
+                      class: Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php
+                      line: 36
+                      function: handle
+                      class: Knuckles\Scribe\Commands\GenerateDocumentation
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/Util.php
+                      line: 43
+                      function: '{closure:Illuminate\Container\BoundMethod::call():35}'
+                      class: Illuminate\Container\BoundMethod
+                      type: '::'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php
+                      line: 96
+                      function: unwrapIfClosure
+                      class: Illuminate\Container\Util
+                      type: '::'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php
+                      line: 35
+                      function: callBoundMethod
+                      class: Illuminate\Container\BoundMethod
+                      type: '::'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/Container.php
+                      line: 799
+                      function: call
+                      class: Illuminate\Container\BoundMethod
+                      type: '::'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Console/Command.php
+                      line: 211
+                      function: call
+                      class: Illuminate\Container\Container
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/symfony/console/Command/Command.php
+                      line: 341
+                      function: execute
+                      class: Illuminate\Console\Command
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Console/Command.php
+                      line: 180
+                      function: run
+                      class: Symfony\Component\Console\Command\Command
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/symfony/console/Application.php
+                      line: 1127
+                      function: run
+                      class: Illuminate\Console\Command
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/symfony/console/Application.php
+                      line: 357
+                      function: doRunCommand
+                      class: Symfony\Component\Console\Application
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/symfony/console/Application.php
+                      line: 196
+                      function: doRun
+                      class: Symfony\Component\Console\Application
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
+                      line: 202
+                      function: run
+                      class: Symfony\Component\Console\Application
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Application.php
+                      line: 1235
+                      function: handle
+                      class: Illuminate\Foundation\Console\Kernel
+                      type: '->'
+                    -
+                      file: /Users/lucho/Sites/atlantica_erp/artisan
+                      line: 16
+                      function: handleCommand
+                      class: Illuminate\Foundation\Application
+                      type: '->'
+                properties:
+                  message:
+                    type: string
+                    example: 'SQLSTATE[08006] [7] could not translate host name "pgsql" to address: nodename nor servname provided, or not known (Connection: pgsql, Host: pgsql, Port: 5432, Database: erp_db, SQL: select * from "personal_access_tokens" where "token" = 52b6290039065c3b2187f7816389a576184bbf52ce590c376dbf6890beb9255e limit 1)'
+                  exception:
+                    type: string
+                    example: Illuminate\Database\QueryException
+                  file:
+                    type: string
+                    example: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                  line:
+                    type: integer
+                    example: 838
+                  trace:
+                    type: array
+                    example:
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                        line: 999
+                        function: runQueryCallback
+                        class: Illuminate\Database\Connection
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                        line: 978
+                        function: tryAgainIfCausedByLostConnection
+                        class: Illuminate\Database\Connection
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                        line: 796
+                        function: handleQueryException
+                        class: Illuminate\Database\Connection
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                        line: 411
+                        function: run
+                        class: Illuminate\Database\Connection
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php
+                        line: 3509
+                        function: select
+                        class: Illuminate\Database\Connection
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php
+                        line: 3494
+                        function: runSelect
+                        class: Illuminate\Database\Query\Builder
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php
+                        line: 4084
+                        function: '{closure:Illuminate\Database\Query\Builder::get():3493}'
+                        class: Illuminate\Database\Query\Builder
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Query/Builder.php
+                        line: 3493
+                        function: onceWithColumns
+                        class: Illuminate\Database\Query\Builder
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+                        line: 902
+                        function: get
+                        class: Illuminate\Database\Query\Builder
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Eloquent/Builder.php
+                        line: 884
+                        function: getModels
+                        class: Illuminate\Database\Eloquent\Builder
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Concerns/BuildsQueries.php
+                        line: 366
+                        function: get
+                        class: Illuminate\Database\Eloquent\Builder
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/sanctum/src/PersonalAccessToken.php
+                        line: 61
+                        function: first
+                        class: Illuminate\Database\Eloquent\Builder
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/sanctum/src/Guard.php
+                        line: 43
+                        function: findToken
+                        class: Laravel\Sanctum\PersonalAccessToken
+                        type: '::'
+                      -
+                        function: __invoke
+                        class: Laravel\Sanctum\Guard
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Auth/RequestGuard.php
+                        line: 56
+                        function: call_user_func
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Auth/GuardHelpers.php
+                        line: 56
+                        function: user
+                        class: Illuminate\Auth\RequestGuard
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php
+                        line: 82
+                        function: check
+                        class: Illuminate\Auth\RequestGuard
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php
+                        line: 61
+                        function: authenticate
+                        class: Illuminate\Auth\Middleware\Authenticate
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Auth\Middleware\Authenticate
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 137
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Routing/Router.php
+                        line: 821
+                        function: then
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Routing/Router.php
+                        line: 800
+                        function: runRouteWithinStack
+                        class: Illuminate\Routing\Router
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Routing/Router.php
+                        line: 764
+                        function: runRoute
+                        class: Illuminate\Routing\Router
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Routing/Router.php
+                        line: 753
+                        function: dispatchToRoute
+                        class: Illuminate\Routing\Router
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php
+                        line: 200
+                        function: dispatch
+                        class: Illuminate\Routing\Router
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 180
+                        function: '{closure:Illuminate\Foundation\Http\Kernel::dispatchToRouter():197}'
+                        class: Illuminate\Foundation\Http\Kernel
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/livewire/livewire/src/Features/SupportDisablingBackButtonCache/DisableBackButtonCacheMiddleware.php
+                        line: 19
+                        function: '{closure:Illuminate\Pipeline\Pipeline::prepareDestination():178}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Livewire\Features\SupportDisablingBackButtonCache\DisableBackButtonCacheMiddleware
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
+                        line: 38
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php
+                        line: 31
+                        function: handle
+                        class: Illuminate\Foundation\Http\Middleware\TransformsRequest
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
+                        line: 38
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php
+                        line: 51
+                        function: handle
+                        class: Illuminate\Foundation\Http\Middleware\TransformsRequest
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Foundation\Http\Middleware\TrimStrings
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php
+                        line: 27
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Http\Middleware\ValidatePostSize
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php
+                        line: 109
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php
+                        line: 74
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Http\Middleware\HandleCors
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php
+                        line: 58
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Http\Middleware\TrustProxies
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php
+                        line: 22
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php
+                        line: 26
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 219
+                        function: handle
+                        class: Illuminate\Http\Middleware\ValidatePathEncoding
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php
+                        line: 137
+                        function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php
+                        line: 175
+                        function: then
+                        class: Illuminate\Pipeline\Pipeline
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php
+                        line: 144
+                        function: sendRequestThroughRouter
+                        class: Illuminate\Foundation\Http\Kernel
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Strategies/Responses/ResponseCalls.php
+                        line: 236
+                        function: handle
+                        class: Illuminate\Foundation\Http\Kernel
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Strategies/Responses/ResponseCalls.php
+                        line: 229
+                        function: callLaravelRoute
+                        class: Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Strategies/Responses/ResponseCalls.php
+                        line: 103
+                        function: makeApiCall
+                        class: Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Strategies/Responses/ResponseCalls.php
+                        line: 39
+                        function: makeResponseCall
+                        class: Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Extractor.php
+                        line: 471
+                        function: __invoke
+                        class: Knuckles\Scribe\Extracting\Strategies\Responses\ResponseCalls
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Extractor.php
+                        line: 397
+                        function: iterateThroughStrategies
+                        class: Knuckles\Scribe\Extracting\Extractor
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Extracting/Extractor.php
+                        line: 94
+                        function: fetchResponses
+                        class: Knuckles\Scribe\Extracting\Extractor
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/GroupedEndpoints/GroupedEndpointsFromApp.php
+                        line: 186
+                        function: processRoute
+                        class: Knuckles\Scribe\Extracting\Extractor
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Console/View/Components/Task.php
+                        line: 41
+                        function: '{closure:Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp::extractEndpointsInfoFromLaravelApp():185}'
+                        class: Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Console/View/Components/Factory.php
+                        line: 59
+                        function: render
+                        class: Illuminate\Console\View\Components\Task
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/GroupedEndpoints/GroupedEndpointsFromApp.php
+                        line: 183
+                        function: __call
+                        class: Illuminate\Console\View\Components\Factory
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/GroupedEndpoints/GroupedEndpointsFromApp.php
+                        line: 73
+                        function: extractEndpointsInfoFromLaravelApp
+                        class: Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/GroupedEndpoints/GroupedEndpointsFromApp.php
+                        line: 51
+                        function: extractEndpointsInfoAndWriteToDisk
+                        class: Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/knuckleswtf/scribe/src/Commands/GenerateDocumentation.php
+                        line: 55
+                        function: get
+                        class: Knuckles\Scribe\GroupedEndpoints\GroupedEndpointsFromApp
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php
+                        line: 36
+                        function: handle
+                        class: Knuckles\Scribe\Commands\GenerateDocumentation
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/Util.php
+                        line: 43
+                        function: '{closure:Illuminate\Container\BoundMethod::call():35}'
+                        class: Illuminate\Container\BoundMethod
+                        type: '::'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php
+                        line: 96
+                        function: unwrapIfClosure
+                        class: Illuminate\Container\Util
+                        type: '::'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/BoundMethod.php
+                        line: 35
+                        function: callBoundMethod
+                        class: Illuminate\Container\BoundMethod
+                        type: '::'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Container/Container.php
+                        line: 799
+                        function: call
+                        class: Illuminate\Container\BoundMethod
+                        type: '::'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Console/Command.php
+                        line: 211
+                        function: call
+                        class: Illuminate\Container\Container
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/symfony/console/Command/Command.php
+                        line: 341
+                        function: execute
+                        class: Illuminate\Console\Command
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Console/Command.php
+                        line: 180
+                        function: run
+                        class: Symfony\Component\Console\Command\Command
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/symfony/console/Application.php
+                        line: 1127
+                        function: run
+                        class: Illuminate\Console\Command
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/symfony/console/Application.php
+                        line: 357
+                        function: doRunCommand
+                        class: Symfony\Component\Console\Application
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/symfony/console/Application.php
+                        line: 196
+                        function: doRun
+                        class: Symfony\Component\Console\Application
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
+                        line: 202
+                        function: run
+                        class: Symfony\Component\Console\Application
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Application.php
+                        line: 1235
+                        function: handle
+                        class: Illuminate\Foundation\Console\Kernel
+                        type: '->'
+                      -
+                        file: /Users/lucho/Sites/atlantica_erp/artisan
+                        line: 16
+                        function: handleCommand
+                        class: Illuminate\Foundation\Application
+                        type: '->'
+                    items:
+                      type: object
+                      properties:
+                        file:
+                          type: string
+                          example: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Database/Connection.php
+                        line:
+                          type: integer
+                          example: 999
+                        function:
+                          type: string
+                          example: runQueryCallback
+                        class:
+                          type: string
+                          example: Illuminate\Database\Connection
+                        type:
+                          type: string
+                          example: '->'
+      tags:
+        - Orders
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                product_id:
+                  type: integer
+                  description: ''
+                  example: 35
+                quantity:
+                  type: integer
+                  description: ''
+                  example: 2
+                unit_price:
+                  type: numeric
+                  description: "Price per unit before discount. Omit to use the customer's price list."
+                  example: '25'
+                  nullable: true
+                discount_percent:
+                  type: numeric
+                  description: 0-100.
+                  example: '0'
+                  nullable: true
+                allow_negative_stock:
+                  type: boolean
+                  description: 'Skip the stock availability check. Defaults to false.'
+                  example: false
+                  nullable: true
+              required:
+                - product_id
+                - quantity
     parameters:
       -
         in: path
@@ -9333,7 +10351,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -9351,7 +10369,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -9609,7 +10627,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -9807,7 +10825,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -9825,7 +10843,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -10083,7 +11101,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -10196,7 +11214,7 @@ paths:
                   description: "Fields depend on the payment method's detail_type."
                   example:
                     notes: 'Pago en efectivo'
-                  properties: {}
+                  properties: {  }
                   nullable: true
                 paid_at:
                   type: date
@@ -10405,7 +11423,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -10423,7 +11441,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -10681,7 +11699,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -10879,7 +11897,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -10897,7 +11915,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -11155,7 +12173,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -11385,7 +12403,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -11403,7 +12421,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -11661,7 +12679,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -11859,7 +12877,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -11877,7 +12895,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -12135,7 +13153,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -12356,7 +13374,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -12374,7 +13392,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -12632,7 +13650,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -12830,7 +13848,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -12848,7 +13866,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -13106,7 +14124,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -13326,7 +14344,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -13344,7 +14362,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -13602,7 +14620,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -13800,7 +14818,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -13818,7 +14836,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -14076,7 +15094,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -14297,7 +15315,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -14315,7 +15333,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -14573,7 +15591,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -14771,7 +15789,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -14789,7 +15807,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -15047,7 +16065,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -15267,7 +16285,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -15285,7 +16303,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -15543,7 +16561,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -15741,7 +16759,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -15759,7 +16777,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -16017,7 +17035,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -16247,7 +17265,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -16265,7 +17283,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -16523,7 +17541,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -16721,7 +17739,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -16739,7 +17757,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -16997,7 +18015,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -17217,7 +18235,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -17235,7 +18253,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -17493,7 +18511,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -17691,7 +18709,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -17709,7 +18727,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -17967,7 +18985,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -18188,7 +19206,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -18206,7 +19224,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -18464,7 +19482,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -18662,7 +19680,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -18680,7 +19698,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -18938,7 +19956,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -19158,7 +20176,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -19176,7 +20194,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -19434,7 +20452,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -19632,7 +20650,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -19650,7 +20668,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -19908,7 +20926,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -20138,7 +21156,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -20156,7 +21174,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -20414,7 +21432,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -20612,7 +21630,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -20630,7 +21648,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -20888,7 +21906,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -21108,7 +22126,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -21126,7 +22144,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -21384,7 +22402,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -21582,7 +22600,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -21600,7 +22618,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -21858,7 +22876,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -21912,7 +22930,7 @@ paths:
                 status:
                   type: string
                   description: ''
-                  example: cancelled
+                  example: completed
                   enum:
                     - draft
                     - completed
@@ -21921,7 +22939,7 @@ paths:
                 transferred_at:
                   type: string
                   description: 'El campo value debe ser una fecha válida.'
-                  example: '2026-11-24T01:20:24'
+                  example: '2026-12-21T11:20:22'
                   nullable: true
                 notes:
                   type: string
@@ -22141,7 +23159,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -22159,7 +23177,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -22417,7 +23435,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -22615,7 +23633,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -22633,7 +23651,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -22891,7 +23909,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -23111,7 +24129,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -23129,7 +24147,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -23387,7 +24405,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -23585,7 +24603,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -23603,7 +24621,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -23861,7 +24879,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -23907,7 +24925,7 @@ paths:
                 status:
                   type: string
                   description: ''
-                  example: cancelled
+                  example: completed
                   enum:
                     - draft
                     - completed
@@ -23915,7 +24933,7 @@ paths:
                 transferred_at:
                   type: string
                   description: 'El campo value debe ser una fecha válida.'
-                  example: '2026-11-24T01:20:24'
+                  example: '2026-12-21T11:20:22'
                   nullable: true
                 notes:
                   type: string
@@ -24116,7 +25134,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -24134,7 +25152,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -24392,7 +25410,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -24590,7 +25608,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -24608,7 +25626,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -24866,7 +25884,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -24927,7 +25945,7 @@ paths:
                 type:
                   type: string
                   description: ''
-                  example: out
+                  example: in
                   enum:
                     - in
                     - out
@@ -24940,12 +25958,12 @@ paths:
                 from:
                   type: string
                   description: 'El campo value debe ser una fecha válida.'
-                  example: '2026-11-24T01:20:24'
+                  example: '2026-12-21T11:20:22'
                   nullable: true
                 to:
                   type: string
                   description: 'El campo value debe ser una fecha válida.'
-                  example: '2026-11-24T01:20:24'
+                  example: '2026-12-21T11:20:22'
                   nullable: true
                 per_page:
                   type: integer
@@ -25137,7 +26155,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -25155,7 +26173,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -25413,7 +26431,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -25611,7 +26629,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -25629,7 +26647,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -25887,7 +26905,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -26117,7 +27135,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -26135,7 +27153,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -26393,7 +27411,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -26591,7 +27609,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -26609,7 +27627,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -26867,7 +27885,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -27087,7 +28105,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -27105,7 +28123,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -27363,7 +28381,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -27561,7 +28579,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -27579,7 +28597,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -27837,7 +28855,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -28091,7 +29109,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -28109,7 +29127,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -28367,7 +29385,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -28565,7 +29583,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -28583,7 +29601,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -28841,7 +29859,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -29071,7 +30089,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -29089,7 +30107,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -29347,7 +30365,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -29545,7 +30563,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -29563,7 +30581,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -29821,7 +30839,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -30041,7 +31059,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -30059,7 +31077,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -30317,7 +31335,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -30515,7 +31533,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -30533,7 +31551,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -30791,7 +31809,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -30850,7 +31868,7 @@ paths:
                 status:
                   type: string
                   description: ''
-                  example: paid
+                  example: received
                   enum:
                     - draft
                     - received
@@ -30860,10 +31878,15 @@ paths:
                   type: number
                   description: 'El tamaño de value debe ser de al menos 0.'
                   example: 84
+                has_vat:
+                  type: boolean
+                  description: ''
+                  example: false
+                  nullable: true
                 received_at:
                   type: string
                   description: 'El campo value debe ser una fecha válida.'
-                  example: '2026-11-24T01:20:23'
+                  example: '2026-12-21T11:20:22'
                   nullable: true
                 items:
                   type: array
@@ -31094,7 +32117,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -31112,7 +32135,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -31370,7 +32393,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -31568,7 +32591,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -31586,7 +32609,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -31844,7 +32867,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -32064,7 +33087,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -32082,7 +33105,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                      line: 21
+                      line: 38
                       function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                       class: Illuminate\Pipeline\Pipeline
                       type: '->'
@@ -32340,7 +33363,7 @@ paths:
                       type: '->'
                     -
                       file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                      line: 198
+                      line: 202
                       function: run
                       class: Symfony\Component\Console\Application
                       type: '->'
@@ -32538,7 +33561,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -32556,7 +33579,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php
-                        line: 21
+                        line: 38
                         function: '{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}'
                         class: Illuminate\Pipeline\Pipeline
                         type: '->'
@@ -32814,7 +33837,7 @@ paths:
                         type: '->'
                       -
                         file: /Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php
-                        line: 198
+                        line: 202
                         function: run
                         class: Symfony\Component\Console\Application
                         type: '->'
@@ -32865,7 +33888,7 @@ paths:
                 status:
                   type: string
                   description: ''
-                  example: draft
+                  example: received
                   enum:
                     - draft
                     - received
@@ -32874,10 +33897,14 @@ paths:
                   type: number
                   description: 'El tamaño de value debe ser de al menos 0.'
                   example: 39
+                has_vat:
+                  type: boolean
+                  description: ''
+                  example: false
                 received_at:
                   type: string
                   description: 'El campo value debe ser una fecha válida.'
-                  example: '2026-11-24T01:20:23'
+                  example: '2026-12-21T11:20:22'
                   nullable: true
     parameters:
       -

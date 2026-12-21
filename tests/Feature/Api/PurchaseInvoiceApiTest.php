@@ -105,6 +105,49 @@ class PurchaseInvoiceApiTest extends TestCase
         $this->assertSame(0, $product->fresh()->stock);
     }
 
+    public function test_it_creates_a_purchase_without_vat(): void
+    {
+        $this->authenticateWith('manage purchases');
+
+        $supplier = Supplier::create(['name' => 'Delta Fijne Wijnen NV']);
+        $product = Product::create(['name' => 'Serbal Malbec', 'sku' => 'SKU-PI-NOVAT', 'purchase_price' => 4.25, 'sale_price' => 10, 'stock' => 0]);
+
+        $response = $this->postJson('/api/v1/purchase-invoices', [
+            'supplier_id' => $supplier->id,
+            'document_number' => 'VOR-NOVAT-1',
+            'has_vat' => false,
+            'total_amount' => 425,
+            'items' => [
+                ['product_id' => $product->id, 'quantity' => 100, 'unit_price' => 4.25, 'total_price' => 425],
+            ],
+        ]);
+
+        $response->assertStatus(201);
+        $response->assertJsonPath('data.has_vat', false);
+
+        $purchaseInvoice = \App\Models\PurchaseInvoice::where('document_number', 'VOR-NOVAT-1')->firstOrFail();
+        $this->assertSame(0.0, $purchaseInvoice->vatRate());
+        $this->assertSame(425.0, $purchaseInvoice->netAmount());
+        $this->assertSame(425.0, $purchaseInvoice->grossAmount());
+    }
+
+    public function test_has_vat_defaults_to_true_when_not_sent(): void
+    {
+        $this->authenticateWith('manage purchases');
+
+        $supplier = Supplier::create(['name' => 'Proveedor Test']);
+        $product = Product::create(['name' => 'Queso', 'sku' => 'SKU-PI-DEFVAT', 'purchase_price' => 5, 'sale_price' => 10, 'stock' => 0]);
+
+        $this->postJson('/api/v1/purchase-invoices', [
+            'supplier_id' => $supplier->id,
+            'document_number' => 'COMPRA-API-DEFVAT',
+            'total_amount' => 100,
+            'items' => [
+                ['product_id' => $product->id, 'quantity' => 20, 'unit_price' => 5, 'total_price' => 100],
+            ],
+        ])->assertJsonPath('data.has_vat', true);
+    }
+
     public function test_it_requires_the_manage_purchases_permission(): void
     {
         $this->authenticateWith('manage stock');

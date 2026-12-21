@@ -234,7 +234,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -255,7 +255,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -556,7 +556,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"
@@ -833,7 +833,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -854,7 +854,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -1155,7 +1155,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"
@@ -1480,7 +1480,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -1501,7 +1501,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -1802,7 +1802,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"
@@ -2067,7 +2067,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -2088,7 +2088,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -2389,7 +2389,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"
@@ -2666,7 +2666,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -2687,7 +2687,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -2988,7 +2988,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"
@@ -3084,7 +3084,7 @@ endpoints:
         name: status
         description: ''
         required: false
-        example: paid
+        example: received
         type: string
         enumValues:
           - draft
@@ -3104,12 +3104,23 @@ endpoints:
         exampleWasSpecified: false
         nullable: false
         deprecated: false
+      has_vat:
+        custom: []
+        name: has_vat
+        description: ''
+        required: false
+        example: false
+        type: boolean
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: true
+        deprecated: false
       received_at:
         custom: []
         name: received_at
         description: 'El campo value debe ser una fecha válida.'
         required: false
-        example: '2026-11-24T01:20:23'
+        example: '2026-12-21T11:20:22'
         type: string
         enumValues: []
         exampleWasSpecified: false
@@ -3197,9 +3208,10 @@ endpoints:
       supplier_id: 16
       warehouse_id: 16
       document_number: 'n'
-      status: paid
+      status: received
       total_amount: 84
-      received_at: '2026-11-24T01:20:23'
+      has_vat: false
+      received_at: '2026-12-21T11:20:22'
       items:
         -
           product_id: 16
@@ -3414,7 +3426,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -3435,7 +3447,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -3736,7 +3748,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"
@@ -3825,7 +3837,7 @@ endpoints:
         name: status
         description: ''
         required: false
-        example: draft
+        example: received
         type: string
         enumValues:
           - draft
@@ -3845,12 +3857,23 @@ endpoints:
         exampleWasSpecified: false
         nullable: false
         deprecated: false
+      has_vat:
+        custom: []
+        name: has_vat
+        description: ''
+        required: false
+        example: false
+        type: boolean
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
       received_at:
         custom: []
         name: received_at
         description: 'El campo value debe ser una fecha válida.'
         required: false
-        example: '2026-11-24T01:20:23'
+        example: '2026-12-21T11:20:22'
         type: string
         enumValues: []
         exampleWasSpecified: false
@@ -3858,9 +3881,10 @@ endpoints:
         deprecated: false
     cleanBodyParameters:
       warehouse_id: 16
-      status: draft
+      status: received
       total_amount: 39
-      received_at: '2026-11-24T01:20:23'
+      has_vat: false
+      received_at: '2026-12-21T11:20:22'
     fileParameters: []
     responses:
       -
@@ -4067,7 +4091,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -4088,7 +4112,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
-                      "line": 21,
+                      "line": 38,
                       "function": "{closure:{closure:Illuminate\\Pipeline\\Pipeline::carry():194}:195}",
                       "class": "Illuminate\\Pipeline\\Pipeline",
                       "type": "->"
@@ -4389,7 +4413,7 @@ endpoints:
                   },
                   {
                       "file": "/Users/lucho/Sites/atlantica_erp/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php",
-                      "line": 198,
+                      "line": 202,
                       "function": "run",
                       "class": "Symfony\\Component\\Console\\Application",
                       "type": "->"

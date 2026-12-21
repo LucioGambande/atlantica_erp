@@ -90,9 +90,13 @@ class PurchaseInvoiceResource extends Resource
                     ->label('Stock')
                     ->content('Mercadería ingresada. Para corregir las líneas, volvé la compra a borrador.')
                     ->visible(fn (?PurchaseInvoice $record): bool => $record?->stock_movements_recorded ?? false),
+                Forms\Components\Toggle::make('has_vat')
+                    ->label('Incluye IVA')
+                    ->helperText('Desactivalo para facturas de proveedores UE con reverse charge (IVA 0%, ej. Delta).')
+                    ->default(true),
                 Forms\Components\TextInput::make('total_amount')
-                    ->label('Total (con IVA)')
-                    ->helperText('Importe final con IVA. Si hay líneas, el total se calcula desde ellas.')
+                    ->label('Total')
+                    ->helperText('Con IVA si "Incluye IVA" está activo, neto si no. Si hay líneas, el total se calcula desde ellas.')
                     ->required()
                     ->numeric()
                     ->minValue(0)
@@ -132,7 +136,7 @@ class PurchaseInvoiceResource extends Resource
                     ->money('EUR')
                     ->sortable(query: function (Builder $query, string $direction): void {
                         $factor = VatTotals::factor();
-                        $query->orderByRaw("(purchase_invoices.total_amount * {$factor}) {$direction}");
+                        $query->orderByRaw("(purchase_invoices.total_amount * CASE WHEN purchase_invoices.has_vat THEN {$factor} ELSE 1 END) {$direction}");
                     })
                     ->toggleable(),
                 Tables\Columns\TextColumn::make('received_at')
