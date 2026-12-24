@@ -40,7 +40,7 @@ return [
         'tax_id' => env('INVOICE_ISSUER_TAX_ID', 'B22978712'),
         'postal_code' => env('INVOICE_ISSUER_POSTAL_CODE', '29640'),
         'city' => env('INVOICE_ISSUER_CITY', 'Fuengirola'),
-        'email' => env('INVOICE_ISSUER_EMAIL', 'ljgambande@gmail.com'),
+        'email' => env('INVOICE_ISSUER_EMAIL', 'ventas@atlanticaterranova.com'),
         'iban' => env('INVOICE_ISSUER_IBAN', 'ES0900497245242510116391'),
     ],
 
